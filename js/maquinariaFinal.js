@@ -428,7 +428,8 @@ let productos = [
     {id: "26",nombre: "Estanteria de Plastico",imagen: "imagenes/estanteriaPlastico.jpg",precioMin: "50",precioMax: "75", stock: 4},
     {id: "27",nombre: "Estanteria de Acero inosidable",imagen: "imagenes/estanteriaAcero1.jpg",precioMin: "150",precioMax: "200", stock: 0},
     {id: "28",nombre: "Carro de Acero Inoxidable",imagen: "imagenes/carritoAcero.jpg",precioMin: "150",precioMax: "200", stock: 1},
-    {ID: "29",nombre: "Bascula", imagen: "imagenes/bascula.jpg", precioMin: "50",precioMax: "100", stock: 0}
+    {id: "29",nombre: "Bascula", imagen: "imagenes/bascula.jpg", precioMin: "50",precioMax: "125", stock: 0},
+    {id: "30",nombre: "Sierra", imagen: "imagenes/sierra1.jpg", precioMin: "50",precioMax: "65", stock: 1}
                 ];
 
 function fecha() {
